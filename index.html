@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dogoma: Schulte grid speed and focus game</title>
+<meta name="description" content="Tap 1 to 25 in order as fast as you can. A free Schulte grid focus game that works offline.">
+<meta name="theme-color" content="#15233b"><meta property="og:title" content="Dogoma"><meta property="og:description" content="Find 1 to 25. Beat your time.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/192.png"><link rel="apple-touch-icon" href="icons/180.png"><link rel="stylesheet" href="styles.css"></head><body>
+<main>
+<header><h1>Dogoma</h1><button id="statsBtn" class="ghost">Statistics</button></header>
+<section id="game"><p>Tap 1 to 25 in order. The clock starts on 1.</p>
+<div class="hud"><div>Next<b id="next">1</b></div><div>Time<b id="time">0.000</b></div><div>Found<b id="prog">0/25</b></div></div>
+<progress id="bar" max="25" value="0" aria-label="Progress"></progress>
+<div id="grid" role="group" aria-label="Number grid"></div>
+<p id="live" class="sr" aria-live="polite"></p>
+<button id="start" class="primary">Start game</button>
+<button id="remind" class="ghost" hidden>Install Dogoma to play offline</button>
+<button id="update" class="ghost" hidden>Update ready. Reload</button></section>
+<section id="result" hidden><h2 tabindex="-1" id="rtitle">Done</h2><p id="final" class="big"></p><p id="diff"></p><dl id="rstats"></dl>
+<button id="again" class="primary">Play again</button><button id="share" class="ghost">Share result</button><p id="shared" role="status"></p></section>
+<dialog id="stats" aria-label="Statistics"><h2>Statistics</h2><dl id="all"></dl><h3>Recent results</h3><ol id="recent"></ol><form method="dialog"><button class="primary">Close</button></form></dialog>
+<dialog id="install" aria-labelledby="ih"><h2 id="ih">Install Dogoma</h2><p>Open it from your home screen and play without internet.</p><p id="how"></p><button id="doInstall" class="primary">Install app</button><form method="dialog"><button class="ghost">Not now</button></form></dialog>
+<footer><span>Dogoma. Shaka. Tsinda.</span><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></footer>
+</main><noscript>Dogoma needs JavaScript.</noscript><script type="module" src="app.js"></script></body></html>
